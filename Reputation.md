@@ -61,7 +61,7 @@ The `batchBurn` function takes two inputs:
 
 **_repRecipients**: `["<address1>", "<address2>"]` => a set of **curly brackets** encapsulates a list of addresses that are **separated by commas**. Each address is encapsulated by a set of **double quotation marks**.
 
-**_repAmounts**: `["<address1>", "<address2>"]` => a set of **curly brackets** encapsulates a list of numbers that are **separated by commas**. The amounts are specified in WEI and there are **no quotation marks**.
+**_repAmounts**: `[<rep_amount_in_wei_for_address1>, <rep_amount_in_wei_for_address2>]` => a set of **curly brackets** encapsulates a list of numbers that are **separated by commas**. The amounts are specified in WEI and there are **no quotation marks**.
 
 The **first address receives the first REP amount**, the **second address receives the second REP amount** and so forth.
 
