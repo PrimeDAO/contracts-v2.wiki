@@ -39,5 +39,41 @@ The `batchBurn` function takes two inputs:
 
 ## Calling the functions from the Gnosis Safe UI
 
-1. As an Gnosis Safe owner click on `New Transaction`:
-[[/images/batchMint/1.png|New Transaction]]
+### batchMint
+
+1. As an Gnosis Safe **owner** click on `New Transaction`:
+
+[[/images/batchMint/1.png|Click New Transaction]]
+
+2. Click on `Contract Interaction`:
+
+[[/images/batchMint/2.png|Fill Contract Interaction]]
+
+3. In the field `Contract address` paste the address of the Reputation contract. For mainnet the address is `0x3ba4ECfb611c9694e7c35D3baf90aB137AFF137b`. The field `ABI` should be filled automatically after the correct address has been pasted. If this is done, the UI should extend automatically and show additional input fields.
+
+[[/images/batchMint/3.png|Enter Contract Address]]
+
+4. Choose function from `method` dropdown. In this example we'll use the `batchMint` function:
+
+[[/images/batchMint/4.png|Choose Method]]
+
+5. Insert `function parameters`. You want to specify the addresses that shall receive REP and how much REP each address shall receive. These information need to be provided as follows
+
+**_repRecipients**: `["<address1>", "<address2>"]` => a set of **curly brackets** encapsulates a list of addresses that are **separated by commas**. Each address is encapsulated by a set of **double quotation marks**.
+
+**_repAmounts**: `["<address1>", "<address2>"]` => a set of **curly brackets** encapsulates a list of numbers that are **separated by commas**. The amounts are specified in WEI and there are **no quotation marks**.
+
+The **first address receives the first REP amount**, the **second address receives the second REP amount** and so forth.
+
+Click on `Review`. The UI should change and show a summary of the transaction
+
+[[/images/batchMint/5.png|Enter parameters]]
+
+6. Click on `submit`. Congratz, you created a transaction request to batchMint reputation. Now the other Safe owners need to confirm the transaction according to the configuration of the Multisig. When that is done, the batchMint function will be executed.
+
+[[/images/batchMint/6.png|Fill Contract Interaction]]
+
+### Other functions (mint, burn, batchBurn)
+
+- `batchBurn` works exactly like `batchMint`
+- `mint` and `burn` are somewhat more straightforward - you only need to provide one address **without quotation marks** and the amount of REP in WEI (no curly brackets, no commas, no quotation marks)
