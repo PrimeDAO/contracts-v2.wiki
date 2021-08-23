@@ -65,7 +65,9 @@ The `batchBurn` function takes two inputs:
 
 The **first address receives the first REP amount**, the **second address receives the second REP amount** and so forth.
 
-Click on `Review`. The UI should change and show a summary of the transaction
+Click on `Review`. The UI should change and show a summary of the transaction.
+
+(The new lines and empty spaces in the screenshot are not necessary and are solely meant to improve readibility. You can add additional whitespaces/new lines as you wish and it will not hurt the functionality.)
 
 [[/images/batchMint/5.png|Enter parameters]]
 
